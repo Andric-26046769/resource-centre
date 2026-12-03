@@ -47,10 +47,7 @@ def go():
     while x != 0:
 
         if x == 1:
-            print("")
-            print("==============================================")
-            print("Add an item")
-            print("==============================================")
+            print_header("Add an item") 
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -151,7 +148,11 @@ def go():
 
     print("Good bye.")
 
-
+def print_header(message): 
+    print("") 
+    print("==============================================") 
+    print(message) 
+    print("==============================================")
 
 
 go()
